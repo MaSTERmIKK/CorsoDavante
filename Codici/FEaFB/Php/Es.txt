@@ -1,0 +1,56 @@
+Esercizio PHP – Gestione di un negozio di videogiochi
+
+Obiettivo
+Realizzare un semplice programma in PHP che simuli la gestione di un negozio di videogiochi, mettendo in pratica le conoscenze fondamentali del linguaggio.
+
+Traccia
+Il programma dovrà permettere di gestire un catalogo di videogiochi, 
+visualizzarne le informazioni, simulare un acquisto e calcolare il prezzo finale applicando eventuali sconti.
+
+
+---------------------------------------------------------------------
+
+1. Creazione del catalogo
+Creare un array multidimensionale contenente almeno 5 videogiochi. 
+Ogni videogioco dovrà possedere le seguenti informazioni:
+- Titolo
+- Genere
+- Prezzo
+- Quantità disponibile
+- Anno di pubblicazione
+
+2. Visualizzazione del catalogo
+Utilizzare un ciclo foreach per stampare tutti i videogiochi e le relative informazioni, 
+indicando se il prodotto è disponibile oppure esaurito.
+
+3. Simulazione di un acquisto
+Definire tramite variabili il videogioco scelto e la quantità desiderata. 
+
+Il programma dovrà verificare che:
+- Il videogioco esista nel catalogo.
+- La quantità richiesta sia maggiore di zero.
+- La quantità richiesta non superi quella disponibile.
+
+4. Calcolo del prezzo
+Applicare uno sconto in base all'importo complessivo dell'acquisto.
+Importo	Sconto
+Inferiore a 50 €	0%
+Da 50 € a meno di 100 €	10%
+Da 100 € a meno di 150 €	15%
+Da 150 € in poi	20%
+
+5. Creazione di funzioni
+Realizzare almeno tre funzioni:
+- mostraCatalogo() – Visualizza tutti i prodotti.
+- calcolaSconto() – Calcola lo sconto da applicare.
+- calcolaTotale() – Restituisce il prezzo finale dell'acquisto.
+
+6. Stampa dello scontrino
+Al termine dell'acquisto, visualizzare:
+- Nome del prodotto acquistato.
+- Quantità acquistata.
+- Prezzo unitario.
+- Totale iniziale.
+- Sconto applicato.
+- Totale finale.
+- Quantità rimanente in magazzino.
